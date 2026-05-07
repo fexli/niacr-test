@@ -23,3 +23,9 @@ function pow(base, exp) {
 }
 
 module.exports = { add, sub, div, pow };
+
+// Add modulo — another smoke-test op.
+function mod(a, b) {
+  return a % b;
+}
+module.exports.mod = mod;
